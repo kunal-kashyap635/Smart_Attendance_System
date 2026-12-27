@@ -1,0 +1,75 @@
+# ==============================
+# Python Virtual Environments
+# ==============================
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+.conda/
+
+# ==============================
+# Environment Variables & Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Python Cache Files
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+.Python
+
+# ==============================
+# Face Recognition Datasets
+# ==============================
+dataset/
+datasets/
+data/
+face_data/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+
+# ==============================
+# Reports & Generated Files
+# ==============================
+reports/
+*.csv
+*.xlsx
+*.xls
+*.pdf
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# IDE & Editor Files
+# ==============================
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ==============================
+# Windows & Operating System
+# ==============================
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ==============================
+# Logs & Temporary Files
+# ==============================
+*.log
+logs/
+tmp/
+temp/
+*.tmp

@@ -1,0 +1,9 @@
+numpy
+pandas
+mysql-connector-python
+python-dotenv
+opencv-python==4.12.0.88
+streamlit
+Pillow
+opencv-contrib-python
+openpyxl
