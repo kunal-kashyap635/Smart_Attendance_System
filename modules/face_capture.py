@@ -1,3 +1,40 @@
+# Face Detection: Determines whether a face exists in an image and identifies its location.
+# Face Recognition: Determines whose face it is.
+
+# For example:
+# - Detection: There is a face in this image.
+# - Recognition: This face belongs to Rahul.
+
+# Understand Haar Cascade
+
+# It is a pre-trained face detection model.
+
+# Parameter	Meaning
+
+# gray- Grayscale image
+# scaleFactor=1.3- Reduces image size between detection scales
+# minNeighbors=5- Controls how many nearby detections support a face
+# minSize=(80,80)- Ignores very small detected regions
+
+# The output contains: (x, y, w, h)
+
+# These represent:
+# - x: Horizontal starting position.
+# - y: Vertical starting position.
+# - w: Face width.
+# - h: Face height.
+
+# - ret tells us whether the frame was captured successfully.
+# - frame contains the actual image from the webcam.
+
+# Why grayscale: Because our initial LBPH recognition pipeline uses grayscale images. Grayscale also reduces image complexity
+
+# What is time.monotonic(): It gives us a continuously increasing time value in seconds.
+
+# current_time = time.monotonic() 
+# if current_time - last_capture_time >= capture_interval:
+# Check how much time has passed since the last image was captured. If at least 0.5 seconds have passed, capture another image.
+
 import cv2
 import os
 import time

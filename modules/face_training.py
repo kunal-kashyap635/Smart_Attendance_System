@@ -1,3 +1,18 @@
+# LBPH stands for:
+
+# Local Binary Patterns Histograms
+# It is a face recognition algorithm available in OpenCV's contrib module.
+# Don't worry about the complicated name. Let's understand it simply.
+# Imagine you have a photograph of Rahul.
+
+# The algorithm:
+# 1. Divides the face image into small regions.
+# 2. Analyzes local pixel patterns and texture.
+# 3. Creates a histogram representing those patterns.
+# 4. Combines information from different facial regions.
+# 5. Uses these patterns to compare faces during recognition.
+
+
 import cv2
 import os
 import numpy as np
