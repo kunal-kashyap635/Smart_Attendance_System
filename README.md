@@ -123,7 +123,7 @@ Install the following before running the project:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone [YOUR_GITHUB_REPOSITORY_URL](https://github.com/kunal-kashyap635/Smart_Attendance_System)
+git clone (https://github.com/kunal-kashyap635/Smart_Attendance_System)
 ```
 
 Navigate to the project directory:
