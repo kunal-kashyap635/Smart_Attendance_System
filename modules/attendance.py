@@ -5,7 +5,6 @@ from database.connect import get_connection
 # 1. MARK STUDENT ATTENDANCE
 # --------------------------------
 
-
 def mark_attendance(student_id):
 
     connection = get_connection()
@@ -40,7 +39,6 @@ def mark_attendance(student_id):
 # --------------------------------
 # 2. GET ALL ATTENDANCE RECORDS
 # --------------------------------
-
 
 def get_attendance_records():
 
